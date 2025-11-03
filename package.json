@@ -1,0 +1,29 @@
+{
+  "name": "kubernetes-demo",
+  "version": "1.0.0",
+  "type":"module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"node --watch index.js",
+    "start": "node index.js",
+    "deploy": "powershell ./deploy.ps1"
+
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pranaykumarjha/Kubernetes-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pranaykumarjha/Kubernetes-demo/issues"
+  },
+  "homepage": "https://github.com/Pranaykumarjha/Kubernetes-demo#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
